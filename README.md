@@ -1,42 +1,69 @@
-# Hi, I'm invkgudron 👋
+# Hi, I'm Adrian Bakero Fernandes 👋
 
-**Marketing Manager · Designer · Video Editor**
+**Marketing Lead · Video Editor · Digital Designer**
+📍 São Paulo, Brazil · 🌎 Open to remote and international roles
 
-I make stories that sell. I plan campaigns, design the visuals and cut the videos that bring a product to life, from the first concept to the final post.
+[![Behance](https://img.shields.io/badge/Behance-Portfolio-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/AbakeroF)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adrianbakero)
+
+I build content engines that grow brands. As **Head of Marketing at Medicinal Pharma**, a sports supplement brand, I run the visual identity, the social calendar and the short-form video that keeps the brand in front of its audience. My background in design and visual communication, plus years in sales, means I make content with the customer and the conversion in mind.
 
 ---
 
 ## 🎯 What I do
 
-| | Skill | What it looks like |
+| | Focus | In practice |
 |---|---|---|
-| 🎬 | **Video editing** | Promo videos, short-form reels, product demos and brand stories, cut for pace and built for each platform |
-| 📱 | **Social media content creation** | Content calendars, scroll-stopping posts and campaigns for Instagram, TikTok, YouTube and LinkedIn |
-| 🧊 | **Product visualization** | Clean product renders, mockups and visuals that show a product at its best before it ships |
-| 📣 | **Advertising** | Ad concepts, copy and creatives, tested and refined to turn attention into results |
+| 🎬 | **Video editing** | Short-form Reels, Stories, ads, corporate videos and animations, edited for pace and for each platform |
+| 📱 | **Social media content** | Daily and weekly content calendars covering Stories, static carousels and Reels |
+| 📣 | **Advertising & campaigns** | Multi-channel campaigns, ad creatives and email marketing, planned with brand leadership |
+| 🧊 | **Product visualization** | 3D models, animations and mockups that show a product at its best |
+| 🎨 | **Brand identity** | Visual identity, brand guides, logo design and re-branding |
 
-## 🧭 Roles I'm aiming for
+## 💼 Experience highlights
 
-- **Marketing Manager**: owning campaigns from strategy to launch
-- **Designer**: building visual identities and assets that stay on brand
-- **Video Editor**: turning raw footage into content people watch to the end
+- **Head of Marketing**, Medicinal Pharma *(2026 to present)*: leads marketing strategy and digital design. Runs the content calendar and produces creative assets. Uses AI tools and workflow automation to scale output.
+- **Sales Marketing Supervisor**, RisePay *(2025 to 2026)*: built a complete sales workflow with automation and ran email marketing campaigns.
+- **Sales Representative**, Vinyl-Pro Window Systems, Toronto *(2023 to 2024)*: generated over **$400,000 CAD** in B2B and B2C sales.
+- **Digital Designer**, Gerry Lewis Inc., Toronto *(2019 to 2020)*: brand architecture for major banks and real estate firms in Latin America and Canada. Made corporate videos, animations and ads.
+- **Digital Designer**, MeisterDRS *(2018 to 2019)*: brand guide, partial re-branding, social media and SEO, and email marketing templates.
+- **Prototype Designer**, Riot Games Brasil *(2017)*: augmented reality and a system for showing 3D objects in live video broadcasts.
 
-## 🛠️ How I work
+## 🎞️ Featured work
 
-1. **Understand the audience.** Who are we talking to, and what do they care about?
-2. **Find the hook.** One clear idea that stops the scroll.
-3. **Design and edit with intent.** Every cut, color and frame has a job.
-4. **Measure and improve.** Ship, read the numbers, make the next one better.
+| Project | What it shows |
+|---|---|
+| [Medicinal Pharma](https://www.behance.net/gallery/258591153/Medicinal-Pharma) | Brand and social content for a sports supplement brand |
+| [Driver Awareness Ad – Absolut Vodka](https://www.behance.net/gallery/23966679/Driver-awareness-AD-Absolut-Vodka) | Advertising concept |
+| [Absolut Lava](https://www.behance.net/gallery/41915049/Absolut-Lava) | Product visualization |
+| [3D Animation – Ojmar Lockers Installation](https://www.behance.net/gallery/87221943/3D-Animation-Ojmar-Lockers-Installation) | 3D product animation |
+| [Prototype – Riot Games](https://www.behance.net/gallery/62264021/Prototype-Riot-Games) | AR and 3D for live broadcasts |
+| [Band Branding & Event Collection](https://www.behance.net/gallery/22565591/Band-Branding-and-Event-Collection) | Branding and event visuals |
 
-## 📂 Featured work
+👉 See everything on **[Behance](https://www.behance.net/AbakeroF)**.
 
-> Portfolio pieces coming soon. Check back or ⭐ my repos to follow along.
+## 🛠️ Tools
 
-## 🤝 Let's connect
+![Adobe Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=flat-square&logo=adobepremierepro&logoColor=white)
+![Adobe After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=flat-square&logo=adobeaftereffects&logoColor=white)
+![Adobe Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
+![Adobe Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white)
+![CapCut](https://img.shields.io/badge/CapCut-000000?style=flat-square&logo=tiktok&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Webflow](https://img.shields.io/badge/Webflow-4353FF?style=flat-square&logo=webflow&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
 
-Open to collaborations, freelance projects and full-time roles in marketing, design and video.
-Reach out through GitHub, or open an issue on any of my repos.
+## 🌍 Languages
+
+Portuguese, English and Russian (native or bilingual) · Spanish (limited working)
+
+## 🎓 Education
+
+- **B.A. Design and Visual Communications**, Centro Universitário Senac *(2014 to 2018)*
+- **B.A. Business Administration and Management**, Universidade Paulista *(in progress, graduating 2027)*
+- **Certifications:** EF SET English C1 (85) · Claude 101
 
 ---
 
-<p align="center"><i>Good content isn't louder. It's clearer.</i></p>
+<p align="center"><i>Open to Marketing and Video Editing roles, full-time or freelance. Let's talk.</i></p>
