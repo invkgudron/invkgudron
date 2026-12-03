@@ -1,6 +1,6 @@
 # Hi, I'm Adrian Bakero Fernandes 👋
 
-**Marketing Lead · Video Editor · Digital Designer**
+**Creative Marketing Lead & Video Editor** · Short-form video, scripting, hooks & CTAs
 📍 São Paulo, Brazil · 🌎 Open to remote and international roles
 
 [![Behance](https://img.shields.io/badge/Behance-Portfolio-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/AbakeroF)
@@ -26,8 +26,8 @@ I build content engines that grow brands. As **Head of Marketing at Medicinal Ph
 - **Head of Marketing**, Medicinal Pharma *(Jan 2026 to Nov 2026)*: led marketing strategy and digital design. Kept a 10,000-follower Instagram audience at a 4–5% engagement rate, wrote the scripts, hooks and CTAs, edited the Reels, and used AI workflows to scale output.
 - **Sales Marketing Supervisor**, RisePay *(Nov 2025 to Jan 2026)*: created sales enablement materials that helped the sales team win small and medium-sized business clients, built an automated sales workflow and ran email marketing campaigns.
 - **Sales Representative**, Vinyl-Pro Window Systems, Toronto *(2023 to 2024)*: generated over **$400,000 CAD** in B2B and B2C sales.
-- **Digital Designer**, Gerry Lewis Inc., Toronto *(2019 to 2020)*: brand architecture for major banks and real estate firms in Latin America and Canada. Made corporate videos, animations and ads.
-- **Digital Designer**, MeisterDRS *(2018 to 2019)*: brand guide, partial re-branding, social media and SEO, and email marketing templates.
+- **Digital Designer**, Gerry Lewis Inc., Toronto *(2019 to 2020)*: produced training videos, animations and learning materials for employees of major Canadian banks (under NDA), and designed brand systems and marketing materials for banking and real estate clients in Canada and Latin America.
+- **Digital Designer**, MeisterDRS *(2018 to 2019)*: built the company's first website, produced 3D product animations, wrote the brand guide, led a partial rebrand, and ran social media, SEO and email marketing.
 - **Prototype Designer**, Riot Games Brasil *(2017)*: augmented reality and a system for showing 3D objects in live video broadcasts.
 
 ## 🎞️ Featured work
