@@ -6,7 +6,7 @@
 [![Behance](https://img.shields.io/badge/Behance-Portfolio-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/AbakeroF)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adrianbakero)
 
-I build content engines that grow brands. As **Head of Marketing at Medicinal Pharma**, a sports supplement brand, I run the visual identity, the social calendar and the short-form video that keeps the brand in front of its audience. My background in design and visual communication, plus years in sales, means I make content with the customer and the conversion in mind.
+I build content engines that grow brands. As **Head of Marketing at Medicinal Pharma**, a sports supplement brand, I ran the visual identity, the social calendar and the short-form video, keeping a **10,000-follower Instagram audience at a 4–5% engagement rate** with carefully scripted hooks and CTAs. My background in design and visual communication, plus years in sales, means I make content with the customer and the conversion in mind.
 
 ---
 
@@ -16,14 +16,15 @@ I build content engines that grow brands. As **Head of Marketing at Medicinal Ph
 |---|---|---|
 | 🎬 | **Video editing** | Short-form Reels, Stories, ads, corporate videos and animations, edited for pace and for each platform |
 | 📱 | **Social media content** | Daily and weekly content calendars covering Stories, static carousels and Reels |
-| 📣 | **Advertising & campaigns** | Multi-channel campaigns, ad creatives and email marketing, planned with brand leadership |
+| ✍️ | **Copywriting & scripting** | Video scripts, hooks and calls to action written to stop the scroll and drive action |
+| 📣 | **Campaigns** | Multi-channel campaigns, sales enablement materials and email marketing, planned with brand leadership |
 | 🧊 | **Product visualization** | 3D models, animations and mockups that show a product at its best |
 | 🎨 | **Brand identity** | Visual identity, brand guides, logo design and re-branding |
 
 ## 💼 Experience highlights
 
-- **Head of Marketing**, Medicinal Pharma *(2026 to present)*: leads marketing strategy and digital design. Runs the content calendar and produces creative assets. Uses AI tools and workflow automation to scale output.
-- **Sales Marketing Supervisor**, RisePay *(2025 to 2026)*: built a complete sales workflow with automation and ran email marketing campaigns.
+- **Head of Marketing**, Medicinal Pharma *(Jan 2026 to Nov 2026)*: led marketing strategy and digital design. Kept a 10,000-follower Instagram audience at a 4–5% engagement rate, wrote the scripts, hooks and CTAs, edited the Reels, and used AI workflows to scale output.
+- **Sales Marketing Supervisor**, RisePay *(Nov 2025 to Jan 2026)*: created sales enablement materials that helped the sales team win small and medium-sized business clients, built an automated sales workflow and ran email marketing campaigns.
 - **Sales Representative**, Vinyl-Pro Window Systems, Toronto *(2023 to 2024)*: generated over **$400,000 CAD** in B2B and B2C sales.
 - **Digital Designer**, Gerry Lewis Inc., Toronto *(2019 to 2020)*: brand architecture for major banks and real estate firms in Latin America and Canada. Made corporate videos, animations and ads.
 - **Digital Designer**, MeisterDRS *(2018 to 2019)*: brand guide, partial re-branding, social media and SEO, and email marketing templates.
@@ -47,11 +48,15 @@ I build content engines that grow brands. As **Head of Marketing at Medicinal Ph
 ![Adobe Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=flat-square&logo=adobepremierepro&logoColor=white)
 ![Adobe After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=flat-square&logo=adobeaftereffects&logoColor=white)
 ![Adobe Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
-![Adobe Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white)
+![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-233A51?style=flat-square&logo=davinciresolve&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
 ![CapCut](https://img.shields.io/badge/CapCut-000000?style=flat-square&logo=tiktok&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Webflow](https://img.shields.io/badge/Webflow-4353FF?style=flat-square&logo=webflow&logoColor=white)
+![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white)
+![Google Ads](https://img.shields.io/badge/Google_Ads-4285F4?style=flat-square&logo=googleads&logoColor=white)
+![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=flat-square&logo=google&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
 
 ## 🌍 Languages
